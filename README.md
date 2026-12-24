@@ -1,16 +1,16 @@
-## Hi there 👋
+# Marin Vulas
+**Freelance web developer & UI designer**
 
-<!--
-**mvdia5-lgtm/mvdia5-lgtm** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I build responsive websites for small businesses. Here I share the front-end tools and interface components I create to solve everyday design problems.
 
-Here are some ideas to get you started:
+### Featured project
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+[**Web Mini Tools →**](https://github.com/mvdia5-lgtm/web-mini-tools)
+
+Pick two screen widths and two font sizes. The fluid type calculator previews how your text scales between them and generates a CSS `clamp()` rule you can paste into your stylesheet.
+
+**Built with** HTML, CSS and vanilla JavaScript · [See the tests](https://github.com/mvdia5-lgtm/web-mini-tools/blob/main/fluid.test.js)
+
+---
+
+Available for freelance web projects.
